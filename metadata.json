@@ -1,0 +1,6 @@
+{
+  "name": "Calculas",
+  "description": "An elegant, aesthetic calculator app with a hidden vault folder to lock, organize, and secure your photos under a custom passcode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
